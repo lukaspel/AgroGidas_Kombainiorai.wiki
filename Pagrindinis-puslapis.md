@@ -27,6 +27,9 @@ Paspaudus ant skelbimo atidaromas langas su skelbimo informacija, aprašu ir kom
 
 ![platus skelbimas](https://github.com/lukaspel/AgroGidas_Kombainiorai/assets/126872678/e7f1add7-79d7-4d08-8554-2350e97c9aad)
 
+*Paieška* <br/>
+![paieška](https://github.com/lukaspel/AgroGidas_Kombainiorai/assets/126872678/f3e30d9b-283a-4775-b28f-69f57b11c090)
+
 
 
 
