@@ -12,6 +12,23 @@ Einan žemyn iš eilės: <br />
 * Skelbimai, kuriuos galima slankioti. <br />
 
 Paspaudus ant skelbimo atidaromas langas su skelbimo informacija, aprašu ir kombaino nuotrauka <br />
+## Nuotraukos
+*Pagrindinis puslapis* <br />
+
+![pagr puslapis](https://github.com/lukaspel/AgroGidas_Kombainiorai/assets/126872678/0957a17e-b245-4992-9fdd-1634dc989b4d)
+
+
+*Mažas skelbimas* <br />
+
+![mini skelbimas](https://github.com/lukaspel/AgroGidas_Kombainiorai/assets/126872678/ff4b9e4b-853b-41bd-b207-be7d85d3f03e)
+
+
+*Platus skelbimas* <br />
+
+![platus skelbimas](https://github.com/lukaspel/AgroGidas_Kombainiorai/assets/126872678/e7f1add7-79d7-4d08-8554-2350e97c9aad)
+
+
+
 
 
 
