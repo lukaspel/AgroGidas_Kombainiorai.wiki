@@ -11,5 +11,7 @@ Einan žemyn iš eilės: <br />
 * Paieškos langas, kuriame galima ieškoti skelbimų. <br />
 * Skelbimai, kuriuos galima slankioti. <br />
 
-Paspaudus ant skelbimo atidaromas 
+Paspaudus ant skelbimo atidaromas langas su skelbimo informacija, aprašu ir kombaino nuotrauka <br />
+
+
 
