@@ -22,3 +22,8 @@ Kiekvienas _Banner_ yra suprogramuotas taip, kad paspaudus ant jo vartotojas nuk
 Visi skelbimai yra talpinami _firebase_ duomenų bazėje. Visi su vartotojo informacija susiję elementai taip pat veikia per _firebase_<br />
 
 Mūsų komanda nusprendė, kad tik Administratorius gali įkelti naujus skelbimus į programėlę, juos redaguoti ar pašalinti. Vartotojas turi susisiekti su projekto komanda, bei nusiųsti visą reikiamą informaciją susijusią su skelbimu, kitu atveju skelbimas į duomenų bazę nebus patalpinamas.
+
+## Įgyvendinimas
+Programėlę nusprendėme programuoti android operacinės sistemos kūrimo aplinkoje - _Android studio_ <Br />
+Tai sukėlė ir įvairių problemų, apie kurias sužinojome tik projekto pabaigoje, kai išmokome tvirtai naudotis _android studio_ <Br />
+Komandoje dirbti sekėsi labai gerai, bet visuomet atsiranda kažkokių keblumų, tačiau su jais susitvarkėme gerai. <Br/>
